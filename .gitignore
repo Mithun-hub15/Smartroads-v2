@@ -5,6 +5,16 @@ backend/node_modules/
 *.log
 backend/Dockerfile.bak
 
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.corrupt*
+
+# Uploads and media
+uploads/
+backend/uploads/
+frontend/uploads/
 
 # Terraform
 .terraform/
@@ -16,3 +26,12 @@ terraform.tfvars
 override.tf
 override.tf.json
 crash.log
+
+# IDE and OS
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
